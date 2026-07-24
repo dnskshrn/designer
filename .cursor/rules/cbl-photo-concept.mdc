@@ -1,0 +1,63 @@
+---
+description: >
+  Фотоконцепт CBL Landing: orange chiaroscuro / documentary 16:9.
+  ОБЯЗАТЕЛЬНО при генерации фото для CBL, Cyber Business League, лендинга
+  турнира, arena photos, esports imagery, user prompts, photo concepts.
+alwaysApply: false
+---
+
+# CBL Photo Concept — Orange Chiaroscuro (LOCKED)
+
+Зафиксированный стиль по фаворитам из Figma (`FAV · Victory leap`, `FAV · Overhead arena`) и промптам пользователя.
+
+## Суть
+
+Живой documentary-кадр с корпоративного LAN-турнира: адреналин, движение, почти чёрный зал, один жёсткий оранжевый источник света. Не студия, не iPhone-stories, не fashion-кампейн — **35mm film / candid event photo** с cinematic contrast.
+
+## Общее ДНК фаворитов (что обязательно повторять)
+
+| Слой | Правило |
+|------|---------|
+| Палитра | Чистый **black + branding orange** (`#FD5B12` / gradient). Почти монохром |
+| Свет | Один интенсивный оранжевый backlight / rim / beam; силуэты; orange lens flare; haze/dust в луче |
+| Тень | Deep black, края кадра «съедены» тьмой, лёгкий underexposure |
+| Движение | Motion blur на руках/жестах, прыжки, cheering — ощущение сорванного момента |
+| Камера | 16:9, imperfect framing, shallow DOF или anamorphic haze, **35mm film grain** |
+| Люди | Европейская внешность, **dark casual** (худи, футболки), не джерси |
+| Место | Корпоративный esports / LAN: мониторы, столы, толпа, арена |
+| Экраны | На мониторах **явно Counter-Strike 2**: FPS-вид, HUD, minimap, оружие |
+
+## Опорные кадры / промпт-типы
+
+1. **Victory leap** — low angle из-за мониторов; 2–3 коллеги выпрыгивают из кресел, руки вверх, смех; orange rim + flare сзади  
+2. **Overhead / observational** — сверху или через толпу; силуэты игроков против orange gradient wall; cheering foreground с motion blur; haze  
+3. *(опционально)* **Macro hands** — руки на мыши/клаве, hard orange beam, dust, chiaroscuro — тот же свет, другой масштаб
+
+## Не делать
+
+- Яркий iPhone computational look / Stories aesthetic
+- Постановочные lineup лицом в камеру
+- Светлая арена, RGB rainbow, «киберпанк неон»
+- Спортивная форма / джерси
+- Пустые/абстрактные экраны — только **CS2**
+- Чистый студийный void без арены (кроме macro close-up)
+
+## Референсы в Figma
+
+Файл: CBL — Landing Prototype (`97gvbGErGBko3au8jBzgYe`)
+
+- Фавориты: `FAV · 2a/2b Victory leap`, `FAV · 3a/3b Overhead arena` (борд `CBL Photo · User Prompts 16:9`)
+- Locked + новые: `CBL PHOTO · LOCKED · Orange Chiaroscuro 16:9`
+
+## Шаблон промпта (копируй структуру)
+
+```
+Candid documentary photograph, corporate esports tournament, [moment].
+[People action with motion blur], dark casual clothing, European appearance.
+[Camera angle]. Monitors clearly show Counter-Strike 2 gameplay —
+CS2 first-person view, HUD, minimap, weapon.
+Near-black environment, intense orange rim/backlight, orange lens flare,
+haze catching orange light, deep black shadows.
+35mm film grain, slight underexposure, imperfect framing, high contrast
+orange and black, cinematic. 16:9
+```

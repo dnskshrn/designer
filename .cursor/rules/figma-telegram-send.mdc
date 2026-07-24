@@ -1,0 +1,25 @@
+---
+description: >
+  Figma → Telegram: всегда экспортировать и слать JPG, если пользователь явно
+  не попросил другой формат (png/svg/pdf). «Без сжатия» = as_document true
+  (файл), формат всё равно JPG. Применять при telegram_send / figma_export_image.
+globs:
+alwaysApply: false
+---
+
+# Figma → Telegram
+
+## Формат
+
+- **Дефолт всегда `jpg`** (export + filename `.jpg`).
+- Другой формат (`png` / `svg` / `pdf`) — **только** если пользователь явно попросил.
+
+## «Без сжатия»
+
+- Значит `as_document: true` (отправка файлом, без photo-compression Telegram).
+- Формат при этом остаётся **JPG**, если не сказано иное.
+
+## Обычная отправка
+
+- `as_document: false` (или не указывать) — картинка в чат.
+- Формат всё равно JPG по умолчанию.

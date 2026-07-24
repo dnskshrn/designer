@@ -1,0 +1,30 @@
+# Local / temp assets (large, regenerable)
+.figma-assets/
+.tmp/
+tmp-icons/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.webp
+*.gif
+*.svg
+
+# Keep skill scripts; ignore accidental binary dumps under skills
+!.cursor/skills/**/*.py
+!.cursor/skills/**/*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
